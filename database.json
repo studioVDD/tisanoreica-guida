@@ -1,0 +1,1877 @@
+[
+  {
+    "name": "Riso integrale",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Farro",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Orzo",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Kamut",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Pizza",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Fette biscottate",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Crackers",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Grissini",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Mais",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Polenta",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Mix cereali",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Pasta integrale",
+    "cat": "Cereali e Derivati",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Pane",
+    "cat": "Cereali e Derivati",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Tofu",
+    "cat": "Proteine Vegetali",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Seitan",
+    "cat": "Proteine Vegetali",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tempeh",
+    "cat": "Proteine Vegetali",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cernia",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Sogliola",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Carpa",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Luccio",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Spigola",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Scorfano",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Razza",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Dentice",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Gamberi",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Gamberetti",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Polpo",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Seppia",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Calamaro",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Trota",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Salmone",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Pesce spada",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Merluzzo",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Nasello",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Palombo",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Rombo",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Triglia",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Acciuga",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Alice",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Branzino",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Orata",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Sgombro",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Salmone affumicato",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tonno fresco",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tonno sott'olio",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tonno al naturale",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Aragosta",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cozze",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Vongole",
+    "cat": "Prodotti Ittici",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Agnello",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Capretto",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Bovino",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Manzo",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Vitello",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Pollo",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tacchino",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Faraona",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Quaglia",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Fagiano",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Coniglio",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Pollo impanato",
+    "cat": "Carni",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Suino",
+    "cat": "Carni",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Maiale",
+    "cat": "Carni",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Puledro",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cavallo",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Rana",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Anatra",
+    "cat": "Carni",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Prosciutto crudo sgrassato",
+    "cat": "Carni Trasformate",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Prosciutto cotto",
+    "cat": "Carni Trasformate",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Speck",
+    "cat": "Carni Trasformate",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Bresaola",
+    "cat": "Carni Trasformate",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Carpaccio",
+    "cat": "Carni Trasformate",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Pancetta affumicata",
+    "cat": "Carni Trasformate",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Latte vaccino",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Latte di soia",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Yogurt vaccino",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Yogurt",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Formaggio grana",
+    "cat": "Latticini",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Parmigiano",
+    "cat": "Latticini",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Formaggi light",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Ricotta",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Latte",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Mozzarella",
+    "cat": "Latticini",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Acqua",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Acqua frizzante",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tè in bustina",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tè",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Caffè",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Caffè d'orzo",
+    "cat": "Bevande",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Bevande tipo cola",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Coca Cola",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Bevande tipo cola zero",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Coca Cola Zero",
+    "cat": "Bevande",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Succhi di frutta",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Alcol",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Vino",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Birra",
+    "cat": "Bevande",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Spezie",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Piante aromatiche",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Basilico",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Prezzemolo",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Rosmarino",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Origano",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Peperoncino",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Aglio",
+    "cat": "Spezie e Aromatiche",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Asparagi",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Bietole",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Spinaci",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Erba brusca",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Carciofi",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cardi",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cicoria",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Crescione",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cavolfiore",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cavolo",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cavolini di Bruxelles",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Broccoli",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Verza",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Crauti",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Finocchio",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Rape",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cuori di palma",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Indivia",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Insalata belga",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Lattuga",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Scarola",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Riccia",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Valeriana",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Rucola",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Radicchio verde",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Radicchio rosso",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Melanzane",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Porri",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cipolle",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Ravanelli",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Sedano",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Zucchine",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Cetrioli",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Carote",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Barbabietole",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Peperoni",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Zucca",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Pomodori",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Pomodoro",
+    "cat": "Ortaggi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Tartufo",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Funghi coltivati",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Funghi",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Germogli di soia",
+    "cat": "Ortaggi",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Patate",
+    "cat": "Ortaggi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Topinambur",
+    "cat": "Ortaggi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Fagioli",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Fagiolini",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Piselli",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Ceci",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Lupini",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Lenticchie",
+    "cat": "Legumi",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Frutta fresca",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Frutta centrifugata",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Frutta frullata",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Mandorle",
+    "cat": "Frutta",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Avocado",
+    "cat": "Frutta",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Noci",
+    "cat": "Frutta",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Olive",
+    "cat": "Frutta",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Capperi",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Mela",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Banana",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Arancia",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Fragole",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Uva",
+    "cat": "Frutta",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Semi di zucca",
+    "cat": "Semi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Semi di finocchio",
+    "cat": "Semi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Semi di girasole",
+    "cat": "Semi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Semi di sesamo",
+    "cat": "Semi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Semi di lino",
+    "cat": "Semi",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Olio extra vergine di oliva",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Olio d'oliva",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Olio di semi",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Olio di mais",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Succo di limone",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Limone",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Aceto di vino",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Aceto balsamico",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Aceto di mele",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Gomasio",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Salsa di soia",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Alghe",
+    "cat": "Condimenti",
+    "phase": 2,
+    "type": "alimento"
+  },
+  {
+    "name": "Zucchero bianco",
+    "cat": "Condimenti",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Zucchero di canna",
+    "cat": "Condimenti",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Zucchero",
+    "cat": "Condimenti",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Miele",
+    "cat": "Condimenti",
+    "phase": 0,
+    "type": "alimento"
+  },
+  {
+    "name": "Stevia",
+    "cat": "Condimenti",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Uova di gallina",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Uova",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Uova di tacchina",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Uova di anatra",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Uova d'oca",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Albume",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Tuorlo",
+    "cat": "Uova",
+    "phase": 12,
+    "type": "alimento"
+  },
+  {
+    "name": "Bevanda Cacao",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cappuccino",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Vaniglia",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 150-200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Fragola",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Mou",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 150-200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Pesca e Mango",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Stracciatella",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Latte e Meringa",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Banana",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Banana Split",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Mirtillo",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cioccolato e Mandorla",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cioccolato e Pera",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cioccolato Amaro",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Ciliegia",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Zabaione",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Pistacchio",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Esotico",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Panna e Fragola",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Caffè (Vegan)",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cioccolato e Pistacchio",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Bevanda Cioccolato e Arachidi",
+    "cat": "PAT Bevande",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Merenda",
+    "prep": "Diluire in 200ml di acqua con shaker"
+  },
+  {
+    "name": "Zuppa ai Funghi",
+    "cat": "PAT Zuppe",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 200ml di acqua, scaldare a fuoco lento o microonde",
+    "note": "Senza glutine, adatta a vegani"
+  },
+  {
+    "name": "Zuppa agli Asparagi",
+    "cat": "PAT Zuppe",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 200ml di acqua, scaldare a fuoco lento o microonde",
+    "note": "Senza glutine, adatta a vegani"
+  },
+  {
+    "name": "Zuppa di Verdure",
+    "cat": "PAT Zuppe",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 200ml di acqua, scaldare a fuoco lento o microonde",
+    "note": "Senza glutine, adatta a vegani"
+  },
+  {
+    "name": "Omelette al Formaggio",
+    "cat": "PAT Omelette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 100ml di acqua, cuocere in padella antiaderente"
+  },
+  {
+    "name": "Omelette al Bacon",
+    "cat": "PAT Omelette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 100ml di acqua, cuocere in padella antiaderente"
+  },
+  {
+    "name": "Base per Pizza Proteica",
+    "cat": "PAT Pane e Pizza",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena (1 volta al dì)",
+    "prep": "Diluire in 50ml di acqua, impastare, stendere e cuocere su carta forno",
+    "note": "Senza glutine"
+  },
+  {
+    "name": "Pane al Naturale",
+    "cat": "PAT Pane e Pizza",
+    "phase": 12,
+    "type": "pat",
+    "uso": "1 fetta al giorno, in alternativa al pane",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Grissini Tisanoreica",
+    "cat": "PAT Pane e Pizza",
+    "phase": 12,
+    "type": "pat",
+    "uso": "1 pacchetto al giorno, in alternativa al pane",
+    "prep": "Pronti all'uso"
+  },
+  {
+    "name": "Crackers Tisanoreica",
+    "cat": "PAT Pane e Pizza",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / accompagnamento",
+    "prep": "Pronti all'uso"
+  },
+  {
+    "name": "Frollini Vaniglia",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronti all'uso, ideali da inzuppare nel tè o caffè"
+  },
+  {
+    "name": "Frollini Cacao e Caffè",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronti all'uso"
+  },
+  {
+    "name": "Frollini Mela e Cannella",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronti all'uso"
+  },
+  {
+    "name": "Ciocomech Fondente",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (3 biscotti = 1 PAT)",
+    "prep": "Pronti all'uso, suddivisibili nell'arco della giornata",
+    "note": "Glycemic Friendly, senza glutine"
+  },
+  {
+    "name": "Ciocomech Cocco",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (3 biscotti = 1 PAT)",
+    "prep": "Pronti all'uso, suddivisibili nell'arco della giornata",
+    "note": "Glycemic Friendly, senza glutine"
+  },
+  {
+    "name": "Ciocomech Arancio",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (3 biscotti = 1 PAT)",
+    "prep": "Pronti all'uso, suddivisibili nell'arco della giornata",
+    "note": "Glycemic Friendly, senza glutine"
+  },
+  {
+    "name": "Wafer Yogurt",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Wafer Vaniglia",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Wafer Cacao",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Plumcake Vaniglia",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino (1 al dì)",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Plumcake Cacao",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino (1 al dì)",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Muffin Vaniglia",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Muffin Cacao",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Croissant Tisanoreica",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Torta Sbrisolona Mandorle",
+    "cat": "PAT Snack Dolci",
+    "phase": 2,
+    "type": "pat",
+    "uso": "Spuntino",
+    "prep": "Pronta all'uso",
+    "note": "Solo Stabilizzazione e Style"
+  },
+  {
+    "name": "Torta Sbrisolona Nocciole e Cioccolato",
+    "cat": "PAT Snack Dolci",
+    "phase": 2,
+    "type": "pat",
+    "uso": "Spuntino",
+    "prep": "Pronta all'uso",
+    "note": "Solo Stabilizzazione e Style"
+  },
+  {
+    "name": "Barretta Nocciola",
+    "cat": "PAT Barrette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / Merenda",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Barretta Cocco",
+    "cat": "PAT Barrette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / Merenda",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Barretta Pistacchio",
+    "cat": "PAT Barrette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / Merenda",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Barretta Frutti Rossi",
+    "cat": "PAT Barrette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / Merenda",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Chips Soia Paprika",
+    "cat": "PAT Snack Salati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / Aperitivo",
+    "prep": "Pronte all'uso",
+    "note": "Keto, 40% proteine"
+  },
+  {
+    "name": "Pane al Formaggio",
+    "cat": "PAT Snack Salati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / accompagnamento",
+    "prep": "Pronto all'uso"
+  },
+  {
+    "name": "Pasta Tisanoreica",
+    "cat": "PAT Pasta e Riso",
+    "phase": 2,
+    "type": "pat",
+    "uso": "Pranzo (solo Stabilizzazione)",
+    "prep": "Cuocere come pasta tradizionale",
+    "note": "Solo Stabilizzazione e Style"
+  },
+  {
+    "name": "Riso Tisanoreica",
+    "cat": "PAT Pasta e Riso",
+    "phase": 2,
+    "type": "pat",
+    "uso": "Pranzo (solo Stabilizzazione)",
+    "prep": "Cuocere come riso tradizionale",
+    "note": "Solo Stabilizzazione e Style"
+  },
+  {
+    "name": "Crema Spalmabile Cacao",
+    "cat": "PAT Creme",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronta all'uso, da spalmare su pane Tisanoreica"
+  },
+  {
+    "name": "Crema Spalmabile Nocciola",
+    "cat": "PAT Creme",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Crema Spalmabile Pistacchio",
+    "cat": "PAT Creme",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Crema Spalmabile Caramello Salato",
+    "cat": "PAT Creme",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Crema Spalmabile Cocco",
+    "cat": "PAT Creme",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronta all'uso"
+  },
+  {
+    "name": "Dessert Panna Cotta",
+    "cat": "PAT Dessert",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Merenda / Dopo pasto",
+    "prep": "Diluire in acqua, mescolare e riporre in frigo"
+  },
+  {
+    "name": "Dessert Crema Cacao",
+    "cat": "PAT Dessert",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Merenda / Dopo pasto",
+    "prep": "Diluire in acqua, mescolare e riporre in frigo"
+  },
+  {
+    "name": "Dessert Tiramisù",
+    "cat": "PAT Dessert",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Merenda / Dopo pasto",
+    "prep": "Diluire in acqua, mescolare e riporre in frigo"
+  },
+  {
+    "name": "Candy Mech",
+    "cat": "PAT Caramelle",
+    "phase": 12,
+    "type": "pat",
+    "uso": "A piacere durante la giornata",
+    "prep": "Pronte all'uso",
+    "note": "Con Attivatore Tisanoreica"
+  },
+  {
+    "name": "Tisanofresh",
+    "cat": "PAT Caramelle",
+    "phase": 12,
+    "type": "pat",
+    "uso": "A piacere durante la giornata",
+    "prep": "Pronte all'uso",
+    "note": "Contro l'alitosi da chetosi"
+  },
+  {
+    "name": "T-Sweeter Dolcificante",
+    "cat": "PAT Dolcificanti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Per dolcificare bevande e PAT",
+    "prep": "Pronto all'uso",
+    "note": "Dolcificante ufficiale Tisanoreica"
+  },
+  {
+    "name": "Barretta Cioccolato Fondente e Nocciola",
+    "cat": "PAT Barrette",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (1 barretta = 1 PAT)",
+    "prep": "Pronta all'uso",
+    "note": "Senza glutine, ricoperta di cioccolato fondente"
+  },
+  {
+    "name": "Biscotti al Cioccolato Fondente",
+    "cat": "PAT Biscotti",
+    "phase": 2,
+    "type": "pat",
+    "uso": "Colazione / Spuntino",
+    "prep": "Pronti all'uso",
+    "note": "Solo Stabilizzazione e Style. Ricchi di fibre e proteine"
+  },
+  {
+    "name": "Biscotto Proteico con Gocce di Cioccolato",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Intensiva: max 3 biscotti/giorno. Stabilizzazione: max 10/giorno",
+    "prep": "Pronti all'uso",
+    "note": "27% proteine, <5% zuccheri, Low Sugar High Pro"
+  },
+  {
+    "name": "Keto Cookies con Gocce di Cioccolato",
+    "cat": "PAT Biscotti",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Intensiva: 1 biscotto/giorno (0 PAT). Stab: 1/giorno (0 PAT)",
+    "prep": "Pronti all'uso, confezionati singolarmente",
+    "note": "Con amido resistente, riduce il glucosio post-prandiale"
+  },
+  {
+    "name": "Pane Integrale Proteico 5 Cereali",
+    "cat": "PAT Pane e Pizza",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Intensiva/Stab: 1 fetta/giorno (0 PAT). Style: 2 fette/giorno",
+    "prep": "Pronto all'uso, a fette",
+    "note": "Ricco di fibre e proteine, pochissimi carboidrati"
+  },
+  {
+    "name": "Pasta Proteica Fusilli",
+    "cat": "PAT Pasta e Riso",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena",
+    "prep": "Cuocere come pasta tradizionale",
+    "note": "Senza glutine, alto contenuto proteico, pochi carboidrati"
+  },
+  {
+    "name": "Pasta Proteica Penne",
+    "cat": "PAT Pasta e Riso",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Pranzo / Cena",
+    "prep": "Cuocere come pasta tradizionale",
+    "note": "Senza glutine, alto contenuto proteico, pochi carboidrati"
+  },
+  {
+    "name": "Keto Mix Biscotti e Crostate Cacao",
+    "cat": "PAT Preparati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Per preparare biscotti e crostate keto",
+    "prep": "Sostituisce la farina: stesse dosi, meno zuccheri e più proteine",
+    "note": "Senza glutine, senza conservanti, a base di farina di mandorle"
+  },
+  {
+    "name": "Keto Mix Biscotti e Crostate Vaniglia",
+    "cat": "PAT Preparati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Per preparare biscotti e crostate keto",
+    "prep": "Sostituisce la farina: stesse dosi, meno zuccheri e più proteine",
+    "note": "Senza glutine, senza conservanti"
+  },
+  {
+    "name": "Keto Mix Torte Soffici Cacao",
+    "cat": "PAT Preparati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Per preparare torte e muffin keto",
+    "prep": "Sostituisce la farina per dolci lievitati",
+    "note": "Senza glutine, senza conservanti, senza zuccheri"
+  },
+  {
+    "name": "Keto Mix Torte Soffici Vaniglia",
+    "cat": "PAT Preparati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Per preparare torte e muffin keto",
+    "prep": "Sostituisce la farina per dolci lievitati",
+    "note": "Senza glutine, senza conservanti, senza zuccheri"
+  },
+  {
+    "name": "Gallette Proteiche",
+    "cat": "PAT Snack Salati",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino / accompagnamento",
+    "prep": "Pronte all'uso",
+    "note": "Sostituto del pane, ricche di proteine"
+  },
+  {
+    "name": "Praline al Cioccolato Fondente",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (max 3 al giorno)",
+    "prep": "Pronte all'uso",
+    "note": "Senza glutine, con Attivatore Tisanoreica"
+  },
+  {
+    "name": "Praline al Cioccolato e Nocciola",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (max 3 al giorno)",
+    "prep": "Pronte all'uso",
+    "note": "Senza glutine, con Attivatore Tisanoreica"
+  },
+  {
+    "name": "Praline al Cioccolato e Cocco",
+    "cat": "PAT Snack Dolci",
+    "phase": 12,
+    "type": "pat",
+    "uso": "Spuntino (max 3 al giorno)",
+    "prep": "Pronte all'uso",
+    "note": "Senza glutine, con Attivatore Tisanoreica"
+  },
+  {
+    "name": "Chewing Gum Tisanoreica",
+    "cat": "PAT Caramelle",
+    "phase": 12,
+    "type": "pat",
+    "uso": "A piacere durante la giornata",
+    "prep": "Pronte all'uso",
+    "note": "Senza zuccheri, con Attivatore metabolico"
+  }
+]
