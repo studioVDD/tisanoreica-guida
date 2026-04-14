@@ -124,11 +124,77 @@ input::placeholder{color:#aaa}
 .faq-a{padding:0 8px 14px 34px;animation:slideUp .2s ease-out}
 .faq-a p{font-size:13px;line-height:1.65;color:#555;background:#f8faf8;padding:12px 14px;border-radius:10px;border-left:3px solid #95d5b2}
 
-.footer{text-align:center;font-size:11px;color:#aaa;margin-top:28px;line-height:1.5;padding:0 10px}
+.footer{text-align:center;font-size:11px;color:#aaa;margin-top:28px;line-height:1.5;padding:0 10px 80px}
+
+/* Bottom Tab Bar */
+.tab-bar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e0e0e0;display:flex;z-index:50;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 12px rgba(0,0,0,.06)}
+.tab-btn{flex:1;padding:10px 0 8px;border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;font-family:'Source Sans 3',sans-serif;font-size:11px;font-weight:600;color:#999;transition:.2s}
+.tab-btn.active{color:#2d6a4f}
+.tab-btn svg{transition:.2s}
+.page{display:none}.page.active{display:block}
+
+/* Diary */
+.diary-header{background:linear-gradient(135deg,#1b4332 0%,#2d6a4f 40%,#40916c 100%);padding:24px 24px 28px;text-align:center;position:relative;overflow:hidden}
+.diary-header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(183,228,199,.15) 0%,transparent 60%)}
+.diary-header>*{position:relative;z-index:1}
+.diary-date-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:8px}
+.diary-date-nav button{background:rgba(255,255,255,.15);border:none;border-radius:50%;width:36px;height:36px;color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+.diary-date-nav button:hover{background:rgba(255,255,255,.25)}
+.diary-date{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;min-width:200px}
+.diary-subtitle{font-size:13px;color:rgba(255,255,255,.6);font-weight:400}
+.diary-view-toggle{display:flex;gap:6px;justify-content:center;margin-top:12px}
+.diary-view-btn{padding:5px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.25);background:transparent;color:rgba(255,255,255,.7);font-size:11px;font-weight:600;cursor:pointer;font-family:'Source Sans 3',sans-serif;transition:.2s}
+.diary-view-btn.active{background:rgba(255,255,255,.2);color:#fff;border-color:rgba(255,255,255,.4)}
+
+.diary-container{max-width:540px;margin:0 auto;padding:0 20px 90px}
+.meal-slot{background:#fff;border-radius:14px;margin-top:14px;border:1px solid #e8efe8;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03)}
+.meal-header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #f0f0f0}
+.meal-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.meal-title{font-size:14px;font-weight:700;color:#1a1a2e;flex:1;margin-left:10px}
+.meal-hint{font-size:10px;color:#999;font-weight:400;display:block}
+.meal-add-btn{width:30px;height:30px;border-radius:50%;border:2px dashed #ccc;background:transparent;color:#999;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+.meal-add-btn:hover{border-color:#2d6a4f;color:#2d6a4f}
+.meal-items{padding:0}
+.meal-item{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #f8f8f8;font-size:13px}
+.meal-item:last-child{border-bottom:none}
+.meal-item-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.meal-item-name{flex:1;color:#333}
+.meal-item-cat{font-size:11px;color:#aaa}
+.meal-item-del{background:none;border:none;color:#ccc;cursor:pointer;font-size:14px;padding:2px;transition:.15s}
+.meal-item-del:hover{color:#c1121f}
+.meal-empty{padding:12px 16px;font-size:12px;color:#ccc;text-align:center;font-style:italic}
+.meal-pat-count{font-size:10px;font-weight:700;padding:2px 8px;border-radius:10px;background:#fef3c7;color:#92400e}
+
+/* Diary Food Picker Modal */
+.picker-overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);backdrop-filter:blur(3px);z-index:60;display:none;align-items:flex-end;justify-content:center}
+.picker-overlay.show{display:flex}
+.picker{background:#fff;border-radius:20px 20px 0 0;width:100%;max-width:540px;max-height:75vh;display:flex;flex-direction:column;box-shadow:0 -8px 32px rgba(0,0,0,.15);animation:slideUp .3s ease-out}
+.picker-handle{width:40px;height:4px;border-radius:2px;background:#ddd;margin:10px auto 0}
+.picker-header{padding:14px 20px 10px;display:flex;align-items:center;gap:10px}
+.picker-search{flex:1;padding:10px 14px;border-radius:12px;border:1px solid #e0e0e0;font-size:15px;font-family:'Source Sans 3',sans-serif;outline:none;background:#f8f8f8}
+.picker-search:focus{border-color:#2d6a4f;background:#fff}
+.picker-close{background:none;border:none;font-size:20px;color:#999;cursor:pointer;padding:4px}
+.picker-list{flex:1;overflow-y:auto;padding:0 12px 20px}
+.picker-item{display:flex;align-items:center;gap:10px;padding:12px;border-radius:10px;cursor:pointer;transition:.15s;border:none;width:100%;background:transparent;text-align:left;font-family:'Source Sans 3',sans-serif}
+.picker-item:hover{background:#f0faf0}
+.picker-item-name{font-size:14px;font-weight:500;color:#1a1a2e}
+.picker-item-cat{font-size:11px;color:#999}
+.picker-item-phase{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px}
+
+/* Summary */
+.summary-card{background:#fff;border-radius:14px;margin-top:14px;padding:18px;border:1px solid #e8efe8;box-shadow:0 1px 4px rgba(0,0,0,.03)}
+.summary-title{font-size:14px;font-weight:700;color:#1a1a2e;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.summary-row{display:flex;justify-content:space-between;padding:6px 0;font-size:13px;border-bottom:1px solid #f5f5f5}
+.summary-row:last-child{border-bottom:none}
+.summary-label{color:#666}
+.summary-value{font-weight:600;color:#1a1a2e}
+.diary-export-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;padding:12px;border-radius:12px;border:1px solid #e0e0e0;background:#fff;font-size:13px;font-weight:600;color:#2d6a4f;cursor:pointer;font-family:'Source Sans 3',sans-serif;width:100%;transition:.15s}
+.diary-export-btn:hover{background:#f0faf0;border-color:#2d6a4f}
 </style>
 </head>
 <body>
 
+<div id="pageSearch" class="page active">
 <div class="hero">
   <div class="hero-badge"><span class="dot"></span> Protocollo Tisanoreica</div>
   <h1>La Tua Guida Alimentare</h1>
@@ -154,6 +220,52 @@ input::placeholder{color:#aaa}
 
   <div id="resultCard"></div>
   <div id="homeSection"></div>
+</div>
+</div>
+
+<!-- DIARY PAGE -->
+<div id="pageDiary" class="page">
+  <div class="diary-header">
+    <div class="diary-date-nav">
+      <button onclick="changeDay(-1)">‹</button>
+      <div>
+        <div class="diary-date" id="diaryDate"></div>
+        <div class="diary-subtitle" id="diarySubtitle"></div>
+      </div>
+      <button onclick="changeDay(1)">›</button>
+    </div>
+    <input type="date" id="diaryDatePicker" style="position:absolute;opacity:0;pointer-events:none">
+    <div class="diary-view-toggle">
+      <button class="diary-view-btn active" data-dv="day" onclick="setDiaryView('day')">Giorno</button>
+      <button class="diary-view-btn" data-dv="week" onclick="setDiaryView('week')">Settimana</button>
+      <button class="diary-view-btn" data-dv="month" onclick="setDiaryView('month')">Mese</button>
+    </div>
+  </div>
+  <div class="diary-container" id="diaryContent"></div>
+</div>
+
+<!-- FOOD PICKER MODAL -->
+<div class="picker-overlay" id="pickerOverlay" onclick="if(event.target===this)closePicker()">
+  <div class="picker">
+    <div class="picker-handle"></div>
+    <div class="picker-header">
+      <input class="picker-search" id="pickerSearch" placeholder="Cerca alimento o PAT..." oninput="renderPickerList()">
+      <button class="picker-close" onclick="closePicker()">✕</button>
+    </div>
+    <div class="picker-list" id="pickerList"></div>
+  </div>
+</div>
+
+<!-- TAB BAR -->
+<div class="tab-bar">
+  <button class="tab-btn active" id="tabSearch" onclick="switchTab('search')">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    Cerca
+  </button>
+  <button class="tab-btn" id="tabDiary" onclick="switchTab('diary')">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    Diario
+  </button>
 </div>
 
 <script>
@@ -448,6 +560,289 @@ function toggleFaqItem(si,ii){
   btn.classList.add('open');
   const item = window._faqData[si].items[ii];
   parent.insertAdjacentHTML('beforeend', `<div class="faq-a"><p>${item.a}</p></div>`);
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// DIARY
+// ═══════════════════════════════════════════════════════════════════════════
+const MEALS = [
+  {id:'colazione', label:'Colazione', icon:'☀️', bg:'#fef3c7', hint:'Caffè/tè + 1 PAT'},
+  {id:'spuntino_am', label:'Spuntino Mattina', icon:'🍵', bg:'#e0f2fe', hint:'Caffè/tè + 1 PAT'},
+  {id:'pranzo', label:'Pranzo', icon:'🍽️', bg:'#d8f3dc', hint:'PAT salato + verdura + avocado'},
+  {id:'spuntino_pm', label:'Spuntino Pomeriggio', icon:'🫖', bg:'#fce7f3', hint:'Caffè/tè + 1 PAT'},
+  {id:'cena', label:'Cena', icon:'🌙', bg:'#e8efe8', hint:'Proteina + verdura + noci'},
+];
+
+let currentDate = new Date();
+let diaryView = 'day';
+let pickerMealId = null;
+
+function getDiary(){ return JSON.parse(localStorage.getItem('tisanoreica-diary') || '{}'); }
+function saveDiary(d){ localStorage.setItem('tisanoreica-diary', JSON.stringify(d)); }
+function dateKey(d){ return d.toISOString().split('T')[0]; }
+function formatDate(d){
+  const days = ['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+  const months = ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+  return {day: days[d.getDay()], full: `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`};
+}
+
+function switchTab(tab){
+  document.getElementById('pageSearch').classList.toggle('active', tab==='search');
+  document.getElementById('pageDiary').classList.toggle('active', tab==='diary');
+  document.getElementById('tabSearch').classList.toggle('active', tab==='search');
+  document.getElementById('tabDiary').classList.toggle('active', tab==='diary');
+  if(tab==='diary') renderDiary();
+}
+
+function changeDay(delta){
+  if(diaryView==='week') currentDate.setDate(currentDate.getDate() + delta*7);
+  else if(diaryView==='month') currentDate.setMonth(currentDate.getMonth() + delta);
+  else currentDate.setDate(currentDate.getDate() + delta);
+  renderDiary();
+}
+
+function setDiaryView(v){
+  diaryView = v;
+  document.querySelectorAll('[data-dv]').forEach(b => b.classList.toggle('active', b.dataset.dv===v));
+  renderDiary();
+}
+
+function renderDiary(){
+  const fmt = formatDate(currentDate);
+  document.getElementById('diaryDate').textContent = diaryView==='day' ? fmt.full : diaryView==='week' ? 'Settimana' : getMName(currentDate.getMonth()) + ' ' + currentDate.getFullYear();
+  document.getElementById('diarySubtitle').textContent = diaryView==='day' ? fmt.day : diaryView==='week' ? getWeekRange(currentDate) : '';
+
+  if(diaryView==='day') renderDayView();
+  else if(diaryView==='week') renderWeekView();
+  else renderMonthView();
+}
+
+function getMName(m){ return ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'][m]; }
+
+function getWeekRange(d){
+  const s = new Date(d); s.setDate(s.getDate() - s.getDay() + 1);
+  const e = new Date(s); e.setDate(e.getDate() + 6);
+  return `${s.getDate()}–${e.getDate()} ${getMName(e.getMonth())}`;
+}
+
+function renderDayView(){
+  const diary = getDiary();
+  const key = dateKey(currentDate);
+  const dayData = diary[key] || {};
+  let patCount = 0;
+
+  let html = '';
+  MEALS.forEach(meal => {
+    const items = dayData[meal.id] || [];
+    const mealPats = items.filter(name => { const f = FOODS.find(x=>x.name===name); return f && f.type==='pat'; }).length;
+    patCount += mealPats;
+
+    html += `<div class="meal-slot">
+      <div class="meal-header">
+        <div class="meal-icon" style="background:${meal.bg}">${meal.icon}</div>
+        <div class="meal-title">${meal.label}<span class="meal-hint">${meal.hint}</span></div>
+        ${mealPats ? `<span class="meal-pat-count">${mealPats} PAT</span>` : ''}
+        <button class="meal-add-btn" onclick="openPicker('${meal.id}')">+</button>
+      </div>`;
+    if(items.length){
+      html += '<div class="meal-items">';
+      items.forEach((name, i) => {
+        const f = FOODS.find(x=>x.name===name);
+        const isPat = f && f.type==='pat';
+        html += `<div class="meal-item">
+          <span class="meal-item-dot" style="background:${isPat?'#f59e0b':'#95d5b2'}"></span>
+          <span class="meal-item-name">${name}</span>
+          ${isPat?'<span style="font-size:9px;font-weight:700;background:#fef3c7;color:#92400e;padding:1px 5px;border-radius:4px">PAT</span>':''}
+          <button class="meal-item-del" onclick="removeDiaryItem('${key}','${meal.id}',${i})">✕</button>
+        </div>`;
+      });
+      html += '</div>';
+    } else {
+      html += '<div class="meal-empty">Nessun alimento registrato</div>';
+    }
+    html += '</div>';
+  });
+
+  // Daily summary
+  const totalItems = Object.values(dayData).flat().length;
+  html += `<div class="summary-card">
+    <div class="summary-title">📊 Riepilogo giornata</div>
+    <div class="summary-row"><span class="summary-label">PAT consumati</span><span class="summary-value" style="color:${patCount>=4?'#2d6a4f':'#f59e0b'}">${patCount} / 4</span></div>
+    <div class="summary-row"><span class="summary-label">Alimenti totali</span><span class="summary-value">${totalItems}</span></div>
+    <div class="summary-row"><span class="summary-label">Pasti compilati</span><span class="summary-value">${MEALS.filter(m=>(dayData[m.id]||[]).length>0).length} / 5</span></div>
+  </div>`;
+
+  html += `<button class="diary-export-btn" onclick="exportDiary()">📤 Esporta diario (testo)</button>`;
+  document.getElementById('diaryContent').innerHTML = html;
+}
+
+function renderWeekView(){
+  const diary = getDiary();
+  const start = new Date(currentDate);
+  start.setDate(start.getDate() - start.getDay() + 1);
+  const dayNames = ['Lun','Mar','Mer','Gio','Ven','Sab','Dom'];
+  let html = '';
+
+  for(let i = 0; i < 7; i++){
+    const d = new Date(start); d.setDate(d.getDate() + i);
+    const key = dateKey(d);
+    const dayData = diary[key] || {};
+    const totalItems = Object.values(dayData).flat().length;
+    const patCount = Object.values(dayData).flat().filter(name => { const f = FOODS.find(x=>x.name===name); return f && f.type==='pat'; }).length;
+    const isToday = dateKey(d) === dateKey(new Date());
+
+    html += `<div class="summary-card" style="cursor:pointer;${isToday?'border-color:#2d6a4f;':''}margin-top:10px" onclick="currentDate=new Date('${key}');setDiaryView('day')">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div><span style="font-weight:700;font-size:14px;${isToday?'color:#2d6a4f':''}">${dayNames[i]}</span> <span style="font-size:13px;color:#999">${d.getDate()}/${d.getMonth()+1}</span></div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="meal-pat-count">${patCount} PAT</span>
+          <span style="font-size:12px;color:#999">${totalItems} alimenti</span>
+        </div>
+      </div>
+      ${totalItems ? `<div style="margin-top:8px;font-size:11px;color:#aaa;line-height:1.6">${Object.values(dayData).flat().slice(0,5).join(', ')}${Object.values(dayData).flat().length>5?'...':''}</div>` : '<div style="margin-top:6px;font-size:11px;color:#ddd;font-style:italic">Nessun dato</div>'}
+    </div>`;
+  }
+
+  html += `<button class="diary-export-btn" onclick="exportDiary()" style="margin-top:16px">📤 Esporta settimana</button>`;
+  document.getElementById('diaryContent').innerHTML = html;
+}
+
+function renderMonthView(){
+  const diary = getDiary();
+  const year = currentDate.getFullYear(), month = currentDate.getMonth();
+  const daysInMonth = new Date(year, month+1, 0).getDate();
+  let html = '<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:16px">';
+  ['L','M','M','G','V','S','D'].forEach(d => html += `<div style="text-align:center;font-size:11px;font-weight:700;color:#999;padding:6px">${d}</div>`);
+
+  const firstDay = (new Date(year, month, 1).getDay() + 6) % 7;
+  for(let i = 0; i < firstDay; i++) html += '<div></div>';
+
+  for(let d = 1; d <= daysInMonth; d++){
+    const dt = new Date(year, month, d);
+    const key = dateKey(dt);
+    const dayData = diary[key] || {};
+    const total = Object.values(dayData).flat().length;
+    const isToday = key === dateKey(new Date());
+    html += `<div onclick="currentDate=new Date('${key}');setDiaryView('day')" style="text-align:center;padding:8px 4px;border-radius:10px;cursor:pointer;font-size:13px;font-weight:${isToday?'700':'500'};background:${total?'#d8f3dc':isToday?'#f0f0f0':'transparent'};color:${isToday?'#2d6a4f':'#333'};border:${isToday?'2px solid #2d6a4f':'2px solid transparent'}">
+      ${d}${total?`<div style="font-size:9px;color:#2d6a4f;margin-top:2px">${total}✓</div>`:''}
+    </div>`;
+  }
+  html += '</div>';
+
+  // Month stats
+  let totalDays = 0, totalPats = 0;
+  for(let d = 1; d <= daysInMonth; d++){
+    const key = dateKey(new Date(year, month, d));
+    const dayData = diary[key] || {};
+    const items = Object.values(dayData).flat();
+    if(items.length) totalDays++;
+    totalPats += items.filter(name => { const f = FOODS.find(x=>x.name===name); return f && f.type==='pat'; }).length;
+  }
+  html += `<div class="summary-card"><div class="summary-title">📊 Riepilogo ${getMName(month)}</div>
+    <div class="summary-row"><span class="summary-label">Giorni compilati</span><span class="summary-value">${totalDays} / ${daysInMonth}</span></div>
+    <div class="summary-row"><span class="summary-label">PAT totali consumati</span><span class="summary-value">${totalPats}</span></div>
+  </div>`;
+
+  html += `<button class="diary-export-btn" onclick="exportDiary()" style="margin-top:16px">📤 Esporta mese</button>`;
+  document.getElementById('diaryContent').innerHTML = html;
+}
+
+// ─── Picker ────────────────────────────────────────────────────────────────
+function openPicker(mealId){
+  pickerMealId = mealId;
+  document.getElementById('pickerSearch').value = '';
+  document.getElementById('pickerOverlay').classList.add('show');
+  renderPickerList();
+  setTimeout(() => document.getElementById('pickerSearch').focus(), 100);
+}
+
+function closePicker(){
+  document.getElementById('pickerOverlay').classList.remove('show');
+  pickerMealId = null;
+}
+
+function renderPickerList(){
+  const q = norm(document.getElementById('pickerSearch').value);
+  let items = FOODS;
+  if(q.length >= 2) items = items.filter(f => norm(f.name).includes(q) || norm(f.cat).includes(q));
+  else items = items.slice(0, 30);
+
+  document.getElementById('pickerList').innerHTML = items.map(f => {
+    const pi = phaseInfo(f.phase);
+    return `<button class="picker-item" onclick="addDiaryItem('${f.name.replace(/'/g,"\\'")}')">
+      <span class="sug-icon" style="background:${pi.bg};color:${pi.color};border:1px solid ${pi.border};width:28px;height:28px;border-radius:6px;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">${pi.icon}</span>
+      <div style="flex:1;min-width:0"><div class="picker-item-name">${f.name}</div><div class="picker-item-cat">${f.type==='pat'?'<span class="pat-badge-sm">PAT</span> ':''}${f.cat}</div></div>
+      <span class="picker-item-phase" style="background:${pi.bg};color:${pi.color}">${phaseTag(f.phase)}</span>
+    </button>`;
+  }).join('') || '<div style="padding:30px;text-align:center;color:#999">Nessun risultato</div>';
+}
+
+function addDiaryItem(name){
+  const diary = getDiary();
+  const key = dateKey(currentDate);
+  if(!diary[key]) diary[key] = {};
+  if(!diary[key][pickerMealId]) diary[key][pickerMealId] = [];
+  diary[key][pickerMealId].push(name);
+  saveDiary(diary);
+  closePicker();
+  renderDiary();
+}
+
+function removeDiaryItem(key, mealId, idx){
+  const diary = getDiary();
+  if(diary[key] && diary[key][mealId]){
+    diary[key][mealId].splice(idx, 1);
+    if(!diary[key][mealId].length) delete diary[key][mealId];
+    if(!Object.keys(diary[key]).length) delete diary[key];
+    saveDiary(diary);
+    renderDiary();
+  }
+}
+
+// ─── Export ────────────────────────────────────────────────────────────────
+function exportDiary(){
+  const diary = getDiary();
+  let text = '═══ DIARIO ALIMENTARE TISANOREICA ═══\n\n';
+  let keys = Object.keys(diary).sort();
+
+  if(diaryView === 'day'){
+    keys = [dateKey(currentDate)].filter(k => diary[k]);
+  } else if(diaryView === 'week'){
+    const s = new Date(currentDate); s.setDate(s.getDate() - s.getDay() + 1);
+    const weekKeys = [];
+    for(let i=0;i<7;i++){ const d=new Date(s);d.setDate(d.getDate()+i);weekKeys.push(dateKey(d)); }
+    keys = weekKeys.filter(k => diary[k]);
+  } else {
+    const y = currentDate.getFullYear(), m = currentDate.getMonth();
+    keys = keys.filter(k => k.startsWith(`${y}-${String(m+1).padStart(2,'0')}`));
+  }
+
+  keys.forEach(key => {
+    const d = new Date(key+'T12:00:00');
+    const fmt = formatDate(d);
+    text += `📅 ${fmt.day} ${fmt.full}\n`;
+    text += '─'.repeat(30) + '\n';
+    const dayData = diary[key];
+    MEALS.forEach(meal => {
+      const items = dayData[meal.id] || [];
+      if(items.length){
+        text += `${meal.icon} ${meal.label}: ${items.join(', ')}\n`;
+      }
+    });
+    text += '\n';
+  });
+
+  if(!keys.length){ text += 'Nessun dato per il periodo selezionato.\n'; }
+
+  if(navigator.share){
+    navigator.share({title:'Diario Tisanoreica', text}).catch(()=>{});
+  } else {
+    const blob = new Blob([text], {type:'text/plain'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'diario-tisanoreica.txt'; a.click();
+    URL.revokeObjectURL(url);
+  }
 }
 </script>
 </body>
