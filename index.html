@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Tisanoreica — Guida Alimentare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Source Sans 3',sans-serif;color:#1a1a2e;background:linear-gradient(165deg,#f0f5f0 0%,#e8efe8 30%,#f5f0eb 70%,#faf8f5 100%);min-height:100vh}
+input::placeholder{color:#aaa}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:#ccc;border-radius:4px}
+@keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+.hero{background:linear-gradient(135deg,#1b4332 0%,#2d6a4f 40%,#40916c 100%);padding:40px 24px 48px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(183,228,199,.15) 0%,transparent 60%),radial-gradient(ellipse at 80% 30%,rgba(173,232,244,.1) 0%,transparent 50%)}
+.hero>*{position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border-radius:40px;padding:6px 18px;margin-bottom:16px;font-size:11px;font-weight:600;letter-spacing:2px;color:rgba(255,255,255,.85);text-transform:uppercase}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:#95d5b2}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,42px);font-weight:700;color:#fff;margin-bottom:8px;line-height:1.15}
+.hero p{color:rgba(255,255,255,.7);font-size:15px;font-weight:300;max-width:420px;margin:0 auto;line-height:1.5}
+
+.container{max-width:540px;margin:0 auto;padding:0 20px 40px}
+.search-wrap{margin-top:-28px;position:relative;z-index:10}
+.search-box{background:#fff;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,.1),0 2px 8px rgba(0,0,0,.05);padding:6px}
+.search-inner{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.search-inner input{flex:1;border:none;outline:none;font-size:16px;font-family:'Source Sans 3',sans-serif;background:transparent;color:#1a1a2e}
+.search-clear{background:#f0f0f0;border:none;border-radius:50%;width:28px;height:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;color:#666}
+
+.type-filter{display:flex;gap:6px;margin-top:10px;justify-content:center}
+.type-btn{padding:6px 14px;border-radius:20px;border:2px solid transparent;font-size:12px;font-weight:600;font-family:'Source Sans 3',sans-serif;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:5px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.type-btn.active{border-color:#2d6a4f;background:#2d6a4f;color:#fff;box-shadow:0 2px 8px rgba(45,106,79,.25)}
+.type-btn:not(.active){background:rgba(255,255,255,.85);color:#555}
+
+.suggestions{position:absolute;top:calc(100% + 36px);left:0;right:0;background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.12);max-height:340px;overflow-y:auto;z-index:100;display:none}
+.suggestions.show{display:block}
+.sug-item{width:100%;display:flex;align-items:center;gap:12px;padding:14px 18px;border:none;background:transparent;cursor:pointer;text-align:left;font-family:'Source Sans 3',sans-serif;border-bottom:1px solid #f0f0f0;transition:.15s}
+.sug-item:last-child{border-bottom:none}
+.sug-item:hover{background:#f8faf8}
+.sug-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0}
+.sug-info{flex:1;min-width:0}
+.sug-name{font-size:15px;font-weight:500;color:#1a1a2e}
+.sug-cat{font-size:12px;color:#888;margin-top:1px;display:flex;align-items:center;gap:4px}
+.pat-badge-sm{font-size:8px;font-weight:800;background:#fef3c7;color:#92400e;padding:1px 5px;border-radius:4px}
+.sug-phase{font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.sug-fav{width:14px;height:14px;flex-shrink:0}
+
+/* Result Card */
+.result{margin-top:24px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06);animation:slideUp .35s ease-out}
+.verdict{padding:28px 24px;text-align:center}
+.verdict-icon{width:56px;height:56px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:24px;font-weight:800}
+.verdict-label{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px;opacity:.8}
+.verdict-name{font-family:'Playfair Display',serif;font-size:26px;font-weight:700}
+.verdict-cat{font-size:13px;opacity:.7;margin-top:4px;display:flex;align-items:center;gap:8px;justify-content:center}
+.pat-badge-lg{font-size:10px;font-weight:700;letter-spacing:1px;background:rgba(255,255,255,.7);color:#b45309;padding:2px 8px;border-radius:6px;text-transform:uppercase}
+.fav-btn{margin-top:14px;display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:30px;font-size:13px;font-weight:600;font-family:'Source Sans 3',sans-serif;cursor:pointer;transition:.25s}
+.details{padding:22px 24px}
+.phase-badges{display:flex;gap:10px;margin-bottom:18px;justify-content:center}
+.phase-badge{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;flex:1;transition:.25s}
+.phase-dot{width:26px;height:26px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.phase-label{font-size:12px;font-weight:600}
+.info-box{border-radius:12px;padding:14px 18px;display:flex;gap:12px;align-items:flex-start;margin-top:12px}
+.info-box p{font-size:13px;line-height:1.55;margin:0;font-weight:400}
+.pat-details{margin-top:16px;border-radius:14px;padding:16px 18px;background:linear-gradient(135deg,#fffbeb,#fef3c7);border:1px solid #fde68a}
+.pat-details-title{font-size:12px;font-weight:700;letter-spacing:1.5px;color:#92400e;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:6px}
+.pat-row{display:flex;gap:8px;margin-bottom:8px;align-items:flex-start}
+.pat-label{font-size:11px;font-weight:700;color:#92400e;min-width:80px}
+.pat-value{font-size:13px;color:#78350f}
+.pat-footer{margin-top:10px;padding-top:10px;border-top:1px solid rgba(146,64,14,.15);font-size:11px;color:#92400e;font-weight:500;line-height:1.5}
+
+/* Home sections */
+.section-header{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.section-title{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#1a1a2e}
+.section-count{font-size:11px;font-weight:600;padding:2px 10px;border-radius:20px}
+.fav-list{display:flex;flex-direction:column;gap:6px}
+.fav-item{background:#fff;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:10px;border:1px solid #f0ece6;box-shadow:0 1px 4px rgba(0,0,0,.03)}
+.fav-item-icon{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.fav-item-btn{flex:1;background:none;border:none;text-align:left;cursor:pointer;font-family:'Source Sans 3',sans-serif;padding:0}
+.fav-item-name{font-size:14px;font-weight:500;color:#1a1a2e}
+.fav-item-cat{font-size:11px;color:#999;display:flex;align-items:center;gap:4px}
+.fav-item-phase{font-size:10px;font-weight:600;padding:2px 8px;border-radius:12px;white-space:nowrap}
+.fav-remove{background:none;border:none;cursor:pointer;padding:4px;opacity:.5;transition:.2s}
+.fav-remove:hover{opacity:1}
+
+.phase-filter{display:flex;gap:8px;margin-bottom:22px;overflow-x:auto;padding-bottom:4px}
+.phase-filter-btn{padding:8px 18px;border-radius:30px;font-size:13px;font-weight:600;font-family:'Source Sans 3',sans-serif;cursor:pointer;white-space:nowrap;transition:.2s}
+.phase-filter-btn.active{border:2px solid #2d6a4f;background:#2d6a4f;color:#fff}
+.phase-filter-btn:not(.active){border:2px solid #ddd;background:#fff;color:#555}
+
+.cat-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.cat-card{background:#fff;border-radius:14px;padding:18px 14px;border:1px solid #e8efe8;text-align:left;cursor:pointer;transition:.2s;box-shadow:0 2px 8px rgba(0,0,0,.03);font-family:'Source Sans 3',sans-serif}
+.cat-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.cat-name{font-size:14px;font-weight:600;color:#1a1a2e;margin-bottom:8px;line-height:1.2}
+.cat-badges{display:flex;gap:6px;flex-wrap:wrap}
+.cat-badge{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px}
+
+.info-card{background:#fff;border-radius:14px;padding:18px;border:1px solid #e8efe8;display:flex;gap:14px;align-items:flex-start;margin-bottom:12px}
+.info-card-num{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;flex-shrink:0}
+.info-card-title{font-size:15px;font-weight:700;margin-bottom:4px}
+.info-card-text{font-size:13px;line-height:1.55;color:#666}
+
+.no-results{margin-top:24px;text-align:center;padding:40px 20px;background:#fff;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+
+/* FAQ */
+.faq-section{margin-top:32px}
+.faq-cat{background:#fff;border-radius:14px;border:1px solid #e8efe8;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.03);transition:.25s;margin-bottom:10px}
+.faq-cat.open{border-color:#d4edda;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.faq-cat-header{width:100%;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;background:transparent;border:none;cursor:pointer;font-family:'Source Sans 3',sans-serif;transition:.2s}
+.faq-cat.open .faq-cat-header{background:linear-gradient(135deg,#f0faf0,#e8f5e8)}
+.faq-cat-title{font-size:15px;font-weight:700}
+.faq-cat-count{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px}
+.faq-cat-arrow{transition:transform .3s}
+.faq-cat.open .faq-cat-arrow{transform:rotate(180deg)}
+.faq-items{padding:0 12px 12px;animation:slideUp .25s ease-out}
+.faq-item{border-bottom:1px solid #f0f0f0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;display:flex;align-items:flex-start;gap:10px;padding:13px 8px;background:transparent;border:none;cursor:pointer;text-align:left;font-family:'Source Sans 3',sans-serif}
+.faq-q-icon{flex-shrink:0;margin-top:2px;transition:transform .2s}
+.faq-q.open .faq-q-icon{transform:rotate(45deg)}
+.faq-q-text{font-size:14px;line-height:1.4;color:#333;transition:.2s}
+.faq-q.open .faq-q-text{font-weight:600;color:#2d6a4f}
+.faq-a{padding:0 8px 14px 34px;animation:slideUp .2s ease-out}
+.faq-a p{font-size:13px;line-height:1.65;color:#555;background:#f8faf8;padding:12px 14px;border-radius:10px;border-left:3px solid #95d5b2}
+
+.footer{text-align:center;font-size:11px;color:#aaa;margin-top:28px;line-height:1.5;padding:0 10px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge"><span class="dot"></span> Protocollo Tisanoreica</div>
+  <h1>La Tua Guida Alimentare</h1>
+  <p>Cerca un alimento o un PAT per scoprire se è consentito nella Fase Intensiva, nella Fase di Stabilizzazione o in entrambe.</p>
+</div>
+
+<div class="container">
+  <div class="search-wrap">
+    <div class="search-box">
+      <div class="search-inner">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#40916c" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="text" placeholder="Cerca un alimento o PAT... (es. pollo, bevanda cacao)">
+        <button class="search-clear" id="clearBtn" style="display:none" onclick="clearSearch()">✕</button>
+      </div>
+    </div>
+    <div class="type-filter">
+      <button class="type-btn active" data-type="all" onclick="setTypeFilter('all')">🔎 Tutto</button>
+      <button class="type-btn" data-type="alimento" onclick="setTypeFilter('alimento')">🥩 Alimenti</button>
+      <button class="type-btn" data-type="pat" onclick="setTypeFilter('pat')">📦 PAT</button>
+    </div>
+    <div class="suggestions" id="suggestions"></div>
+  </div>
+
+  <div id="resultCard"></div>
+  <div id="homeSection"></div>
+</div>
+
+<script>
+// ─── State ─────────────────────────────────────────────────────────────────
+let FOODS = [];
+let favorites = JSON.parse(localStorage.getItem('tisanoreica-favs') || '[]');
+let typeFilter = 'all';
+let phaseFilter = 'all';
+let selectedFood = null;
+
+// ─── Load Database ─────────────────────────────────────────────────────────
+fetch('database.json').then(r => r.json()).then(data => { FOODS = data; renderHome(); }).catch(e => {
+  document.getElementById('homeSection').innerHTML = '<div class="no-results"><p style="font-size:15px;font-weight:500;color:#c1121f">Errore nel caricamento del database.</p><p style="font-size:13px;color:#999;margin-top:8px">Assicurarsi che database.json sia presente nella stessa cartella.</p></div>';
+});
+
+// ─── Helpers ───────────────────────────────────────────────────────────────
+function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[''`]/g,"'").trim(); }
+
+function phaseInfo(ph){
+  const map = {
+    1:  {label:'Solo Fase Intensiva',icon:'1',color:'#2d6a4f',bg:'linear-gradient(135deg,#d8f3dc,#b7e4c7)',border:'#95d5b2',verdict:'CONSENTITO',desc:'Questo alimento è consentito esclusivamente durante la Fase Intensiva.'},
+    2:  {label:'Solo Fase Stabilizzazione',icon:'2',color:'#0077b6',bg:'linear-gradient(135deg,#caf0f8,#ade8f4)',border:'#90e0ef',verdict:'CONSENTITO',desc:'Questo alimento viene reintrodotto nella Fase di Stabilizzazione. Non è consentito in Fase Intensiva.'},
+    12: {label:'Entrambe le Fasi',icon:'✓',color:'#2d6a4f',bg:'linear-gradient(135deg,#d8f3dc,#b7e4c7)',border:'#95d5b2',verdict:'CONSENTITO',desc:'Ottima scelta! Consentito sia in Fase Intensiva che in Fase di Stabilizzazione.'},
+    0:  {label:'Non Consentito',icon:'✗',color:'#c1121f',bg:'linear-gradient(135deg,#fde8e8,#f8d7da)',border:'#f5c6cb',verdict:'NON CONSENTITO',desc:'Questo alimento non è previsto nel protocollo Tisanoreica. Evitarlo durante entrambe le fasi.'}
+  };
+  return map[ph] || map[0];
+}
+
+function funFact(f){
+  const n = norm(f.name);
+  if(f.type==='pat' && f.cat==='PAT Bevande') return 'Le bevande PAT vanno diluite solo in acqua, mai nel latte. Ogni busta = 1 PAT = 19g di proteine.';
+  if(f.type==='pat' && (f.cat==='PAT Zuppe'||f.cat==='PAT Omelette')) return 'Il PAT salato si assume a pranzo o a cena, 1 sola volta al giorno. Puoi aggiungere spezie ed erbe a piacere.';
+  if(f.type==='pat' && n.includes('ciocomech')) return '3 biscotti Ciocomech = 1 PAT, suddivisibili nella giornata. Glycemic Friendly, con amido resistente.';
+  if(f.type==='pat' && f.cat==='PAT Barrette') return 'Ogni barretta = 1 PAT (19g di proteine). Pratica da portare con sé.';
+  if(f.type==='pat' && f.cat==='PAT Pane e Pizza') return 'Prodotti da forno a basso carico glicemico. Max 1 porzione al giorno in alternativa al pane.';
+  if(f.type==='pat' && f.cat==='PAT Creme') return 'Creme spalmabili ricche di proteine e a basso contenuto di zuccheri. Ideali su pane Tisanoreica.';
+  if(f.type==='pat' && f.cat==='PAT Caramelle') return 'Preferire le caramelle Tisanoreica a quelle "senza zucchero" del commercio, che possono contenere zuccheri nascosti.';
+  if(f.type==='pat' && f.cat==='PAT Preparati') return 'I Keto Mix sostituiscono la farina tradizionale, permettendo dolci proteici senza zuccheri.';
+  if(f.type==='pat' && n.includes('pralin')) return 'Praline: piccolo sfizio consentito anche in intensiva. Max 3 al giorno, senza glutine.';
+  if(f.type==='pat' && n.includes('pasta proteica')) return 'Pasta proteica senza glutine, alto contenuto proteico. Si cucina come la tradizionale.';
+  if(f.type==='pat' && n.includes('pane integrale')) return 'Pane integrale 5 cereali: 1 fetta/giorno = 0 PAT. Ricco di fibre, ottimo come companatico.';
+  if(f.type==='pat') return 'Tutti i PAT contengono l\'Attivatore Tisanoreica: mix di 10+ erbe officinali (Carciofo, Griffonia, Malva, Papaya).';
+  if(f.phase===0 && f.cat==='Ortaggi') return 'Ortaggi gialli/arancioni/rossi: contenuto glucidico superiore, incompatibile con la chetosi.';
+  if(f.cat==='Latticini') return 'I latticini contengono lattosio, zucchero semplice non compatibile con il protocollo.';
+  if(n.includes('pizza')||n.includes('pane')) return 'Farina raffinata = alto indice glicemico, non compatibile con nessuna fase.';
+  if(f.cat==='Legumi') return 'Legumi reintrodotti gradualmente in stabilizzazione per il contenuto glucidico.';
+  if(f.phase===12 && f.cat==='Prodotti Ittici') return 'Eccellente fonte proteica per il protocollo. Porzione: 200g.';
+  if(f.phase===12 && f.cat==='Carni') return 'Privare del grasso visibile. Porzione: 100g.';
+  if(n.includes('avocado')||n.includes('noci')) return 'Uniche eccezioni nella frutta, consentiti per il profilo lipidico.';
+  if(f.phase===0 && f.cat==='Frutta') return 'La frutta contiene fruttosio. Va evitata (eccezione: avocado e noci).';
+  if(n.includes('zucchero')||n.includes('miele')) return 'Zuccheri semplici: incompatibili con il protocollo Tisanoreica.';
+  if(n.includes('aceto balsamico')) return 'Contiene zuccheri. Ammesso solo in stabilizzazione a piccole dosi.';
+  return null;
+}
+
+function isFav(name){ return favorites.includes(name); }
+function toggleFav(name){
+  if(isFav(name)) favorites = favorites.filter(f=>f!==name);
+  else favorites.push(name);
+  localStorage.setItem('tisanoreica-favs', JSON.stringify(favorites));
+  if(selectedFood) showResult(selectedFood);
+  else renderHome();
+}
+
+function phaseTag(ph){ return ph===12?'F1+F2':ph===1?'F1':ph===2?'F2':'NO'; }
+
+// ─── Search ────────────────────────────────────────────────────────────────
+const searchInput = document.getElementById('searchInput');
+const sugBox = document.getElementById('suggestions');
+const clearBtn = document.getElementById('clearBtn');
+
+searchInput.addEventListener('input', function(){
+  selectedFood = null;
+  document.getElementById('resultCard').innerHTML = '';
+  const q = norm(this.value);
+  clearBtn.style.display = q ? 'flex' : 'none';
+  if(q.length < 2){ sugBox.classList.remove('show'); if(!q) renderHome(); else document.getElementById('homeSection').innerHTML=''; return; }
+  document.getElementById('homeSection').innerHTML = '';
+  const results = FOODS.filter(f => {
+    if(typeFilter!=='all' && f.type!==typeFilter) return false;
+    if(!(norm(f.name).includes(q) || norm(f.cat).includes(q))) return false;
+    if(phaseFilter==='1') return f.phase===1||f.phase===12;
+    if(phaseFilter==='2') return f.phase===2||f.phase===12;
+    if(phaseFilter==='0') return f.phase===0;
+    return true;
+  }).slice(0,15);
+  if(!results.length){ sugBox.classList.remove('show'); document.getElementById('resultCard').innerHTML='<div class="no-results"><div style="font-size:36px;margin-bottom:12px">🔍</div><p style="font-size:15px;font-weight:500;color:#555">Alimento non trovato</p><p style="font-size:13px;color:#999;margin-top:8px">Prova con un nome diverso o più generico.</p></div>'; return; }
+  sugBox.innerHTML = results.map((f,i) => {
+    const pi = phaseInfo(f.phase);
+    return `<button class="sug-item" onclick="selectFood(${i},'${f.name.replace(/'/g,"\\'")}')">
+      <span class="sug-icon" style="background:${pi.bg};color:${pi.color};border:1px solid ${pi.border}">${pi.icon}</span>
+      <div class="sug-info"><div class="sug-name">${f.name}</div><div class="sug-cat">${f.type==='pat'?'<span class="pat-badge-sm">PAT</span>':''}${f.cat}</div></div>
+      <span class="sug-phase" style="color:${pi.color};background:${pi.bg}">${phaseTag(f.phase)}</span>
+      ${isFav(f.name)?'<svg class="sug-fav" viewBox="0 0 24 24" fill="#e76f51"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>':''}
+    </button>`;
+  }).join('');
+  sugBox.classList.add('show');
+  // Store refs for selection
+  sugBox._results = results;
+});
+
+searchInput.addEventListener('focus', ()=>{ if(norm(searchInput.value).length>=2) sugBox.classList.add('show'); });
+document.addEventListener('mousedown', e=>{ if(!sugBox.contains(e.target) && e.target!==searchInput) sugBox.classList.remove('show'); });
+
+function selectFood(idx, name){
+  const f = FOODS.find(x => x.name === name);
+  if(!f) return;
+  selectedFood = f;
+  searchInput.value = f.name;
+  clearBtn.style.display = 'flex';
+  sugBox.classList.remove('show');
+  document.getElementById('homeSection').innerHTML = '';
+  showResult(f);
+}
+
+function clearSearch(){ searchInput.value=''; clearBtn.style.display='none'; selectedFood=null; document.getElementById('resultCard').innerHTML=''; sugBox.classList.remove('show'); renderHome(); searchInput.focus(); }
+
+function setTypeFilter(t){
+  typeFilter = t;
+  document.querySelectorAll('.type-btn').forEach(b => b.classList.toggle('active', b.dataset.type===t));
+  searchInput.dispatchEvent(new Event('input'));
+}
+
+// ─── Result Card ───────────────────────────────────────────────────────────
+function showResult(f){
+  const pi = phaseInfo(f.phase);
+  const ff = funFact(f);
+  const faved = isFav(f.name);
+  const isCarni = f.cat==='Carni'||f.cat==='Prodotti Ittici';
+  let html = `<div class="result">
+    <div class="verdict" style="background:${pi.bg};border-bottom:2px solid ${pi.border}">
+      <div class="verdict-icon" style="color:${pi.color};box-shadow:0 4px 16px ${pi.border}">${pi.icon}</div>
+      <div class="verdict-label" style="color:${pi.color}">${pi.verdict}</div>
+      <div class="verdict-name" style="color:${pi.color}">${f.name}</div>
+      <div class="verdict-cat" style="color:${pi.color}">
+        ${f.type==='pat'?'<span class="pat-badge-lg">PAT</span>':''}${f.cat}
+      </div>
+      <button class="fav-btn" onclick="toggleFav('${f.name.replace(/'/g,"\\'")}')" style="border:2px solid ${faved?'#e76f51':'rgba(0,0,0,.12)'};background:${faved?'rgba(231,111,81,.1)':'rgba(255,255,255,.7)'};color:${faved?'#e76f51':pi.color}">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="${faved?'#e76f51':'none'}" stroke="${faved?'#e76f51':'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        ${faved?'Nei preferiti':'Aggiungi ai preferiti'}
+      </button>
+    </div>
+    <div class="details">
+      <div class="phase-badges">
+        <div class="phase-badge" style="background:${(f.phase===1||f.phase===12)?'#d8f3dc':'#f5f5f5'};border:2px solid ${(f.phase===1||f.phase===12)?'#95d5b2':'#e0e0e0'}">
+          <span class="phase-dot" style="background:${(f.phase===1||f.phase===12)?'#2d6a4f':'#ccc'}">${(f.phase===1||f.phase===12)?'✓':'1'}</span>
+          <span class="phase-label" style="color:${(f.phase===1||f.phase===12)?'#2d6a4f':'#999'}">Fase Intensiva</span>
+        </div>
+        <div class="phase-badge" style="background:${(f.phase===2||f.phase===12)?'#caf0f8':'#f5f5f5'};border:2px solid ${(f.phase===2||f.phase===12)?'#90e0ef':'#e0e0e0'}">
+          <span class="phase-dot" style="background:${(f.phase===2||f.phase===12)?'#0077b6':'#ccc'}">${(f.phase===2||f.phase===12)?'✓':'2'}</span>
+          <span class="phase-label" style="color:${(f.phase===2||f.phase===12)?'#0077b6':'#999'}">Fase Stabilizzazione</span>
+        </div>
+      </div>
+      <p style="font-size:14px;line-height:1.65;color:#555;text-align:center;margin-bottom:16px">${pi.desc}</p>`;
+  if(ff) html += `<div class="info-box" style="background:#f8faf8;border:1px solid #e8efe8"><span style="font-size:18px;flex-shrink:0;margin-top:1px">💡</span><p style="color:#2d6a4f">${ff}</p></div>`;
+  if(f.phase!==0 && isCarni) html += `<div class="info-box" style="background:#faf8f5;border:1px solid #f0ece6;margin-top:12px"><span style="font-size:18px;flex-shrink:0;margin-top:1px">⚖️</span><p style="color:#8a6d3b"><strong>Porzione:</strong> ${f.cat==='Carni'?'100g privata del grasso visibile':'200g al netto degli scarti'}</p></div>`;
+  if(f.type==='pat'){
+    html += `<div class="pat-details"><div class="pat-details-title"><span>📦</span> Dettagli PAT</div>`;
+    if(f.uso) html += `<div class="pat-row"><span class="pat-label">Quando:</span><span class="pat-value">${f.uso}</span></div>`;
+    if(f.prep) html += `<div class="pat-row"><span class="pat-label">Come:</span><span class="pat-value">${f.prep}</span></div>`;
+    if(f.note) html += `<div class="pat-row"><span class="pat-label">Note:</span><span class="pat-value">${f.note}</span></div>`;
+    html += `<div class="pat-footer">${f.phase===12?'⚡ Intensiva: 4 PAT/giorno · Stabilizzazione: 2 PAT/giorno':'⚡ Solo Stabilizzazione · 2 PAT/giorno'}</div></div>`;
+  }
+  html += '</div></div>';
+  document.getElementById('resultCard').innerHTML = html;
+}
+
+// ─── Home Screen ───────────────────────────────────────────────────────────
+function renderHome(){
+  const favFoods = favorites.map(n => FOODS.find(f=>f.name===n)).filter(Boolean);
+  const cats = {};
+  FOODS.forEach(f => {
+    if(!cats[f.cat]) cats[f.cat] = {i:0,s:0,n:0};
+    if(f.phase===12||f.phase===1) cats[f.cat].i++;
+    if(f.phase===12||f.phase===2) cats[f.cat].s++;
+    if(f.phase===0) cats[f.cat].n++;
+  });
+
+  let html = '<div style="margin-top:28px">';
+
+  // Favorites
+  if(favFoods.length){
+    html += `<div style="margin-bottom:24px"><div class="section-header">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#e76f51"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span class="section-title">I tuoi Preferiti</span>
+      <span class="section-count" style="background:rgba(231,111,81,.12);color:#e76f51">${favFoods.length}</span>
+    </div><div class="fav-list">`;
+    favFoods.forEach(f => {
+      const pi = phaseInfo(f.phase);
+      html += `<div class="fav-item">
+        <span class="fav-item-icon" style="background:${pi.bg};border:1px solid ${pi.border};color:${pi.color}">${pi.icon}</span>
+        <button class="fav-item-btn" onclick="selectFood(0,'${f.name.replace(/'/g,"\\'")}')">
+          <div class="fav-item-name">${f.name}</div>
+          <div class="fav-item-cat">${f.type==='pat'?'<span class="pat-badge-sm">PAT</span>':''}${f.cat}</div>
+        </button>
+        <span class="fav-item-phase" style="color:${pi.color};background:${pi.bg}">${phaseTag(f.phase)}</span>
+        <button class="fav-remove" onclick="toggleFav('${f.name.replace(/'/g,"\\'")}')"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c1121f" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>`;
+    });
+    html += '</div></div>';
+  }
+
+  // Categories
+  html += '<div class="cat-grid">';
+  Object.entries(cats).forEach(([cat, c]) => {
+    html += `<button class="cat-card" onclick="searchInput.value='${cat.split(' ')[0].toLowerCase()}';searchInput.dispatchEvent(new Event('input'));searchInput.focus()">
+      <div class="cat-name">${cat}</div><div class="cat-badges">
+      ${c.i?`<span class="cat-badge" style="background:#d8f3dc;color:#2d6a4f">F1: ${c.i}</span>`:''}
+      ${c.s?`<span class="cat-badge" style="background:#caf0f8;color:#0077b6">F2: ${c.s}</span>`:''}
+      ${c.n?`<span class="cat-badge" style="background:#fde8e8;color:#c1121f">No: ${c.n}</span>`:''}
+      </div></button>`;
+  });
+  html += '</div>';
+
+  // Info cards
+  html += `<div style="margin-top:24px">
+    <div class="info-card"><span class="info-card-num" style="background:#d8f3dc;color:#2d6a4f">1</span><div><div class="info-card-title" style="color:#2d6a4f">Fase Intensiva</div><div class="info-card-text">Eliminazione totale degli zuccheri. Concessi: carni, pesce, uova, verdure verdi, olio d'oliva, avocado, noci. 4 PAT al giorno.</div></div></div>
+    <div class="info-card"><span class="info-card-num" style="background:#caf0f8;color:#0077b6">2</span><div><div class="info-card-title" style="color:#0077b6">Fase di Stabilizzazione</div><div class="info-card-text">Reinserimento graduale dei carboidrati a basso IG: pasta integrale, riso, farro, kamut, legumi, verdure colorate. 2 PAT al giorno.</div></div></div>
+  </div>`;
+
+  // FAQ
+  html += renderFAQ();
+
+  html += '<p class="footer">Le informazioni sono tratte dal protocollo ufficiale Tisanoreica® e dalle FAQ ufficiali di Gianluca Mech S.r.l.</p>';
+  html += '</div>';
+  document.getElementById('homeSection').innerHTML = html;
+}
+
+function renderFAQ(){
+  const faq = [
+    {cat:'Il Protocollo', items:[
+      {q:'Si possono seguire più cicli in un anno?',a:'Sì, lasciando almeno 2-3 mesi tra un ciclo e l\'altro. Sempre con autorizzazione medica.'},
+      {q:'La Dieta Tisanoreica è iperproteica?',a:'No, è normoproteica, ipoglucidica e ipocalorica.'},
+      {q:'Cosa sono i PAT e come si assumono?',a:'Il PAT = 19g di proteine. Prodotti in polvere: diluire in acqua con shaker. Intensiva: 4 PAT/giorno, Stabilizzazione: 2 PAT/giorno.'},
+    ]},
+    {cat:'Alimenti e Bevande', items:[
+      {q:'Si può macchiare il caffè con latte?',a:'No. Anche piccole quantità di lattosio possono far uscire dalla chetosi.'},
+      {q:'Perché le verdure colorate sono vietate in Fase 1?',a:'Contenuto glucidico superiore rispetto a quelle bianche/verdi. Si reintroducono in Stabilizzazione.'},
+      {q:'Lo yogurt è ammesso?',a:'No in Intensiva. Da evitare anche in Stabilizzazione per il lattosio.'},
+      {q:'I legumi si possono mangiare?',a:'Solo in Fase di Stabilizzazione.'},
+      {q:'L\'aceto balsamico?',a:'Sconsigliato in intensiva (contiene zuccheri). Piccole dosi in stabilizzazione.'},
+      {q:'Coca Cola Zero?',a:'Compatibile (dolcificanti artificiali). Altre bibite light vanno evitate.'},
+    ]},
+    {cat:'Benessere', items:[
+      {q:'È normale sentirsi spossati?',a:'Sì, nei primi giorni di chetosi. I fitoestratti della Decottopia riducono questi sintomi.'},
+      {q:'Come comportarsi con lo sport?',a:'Segnalare al medico per un apporto proteico adeguato.'},
+      {q:'I fitoestratti interagiscono con farmaci?',a:'È possibile. Valutazione medica preventiva indispensabile.'},
+    ]}
+  ];
+  let h = '<div class="faq-section"><div class="section-header" style="margin-top:32px"><span style="width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#fef3c7,#fde68a);display:flex;align-items:center;justify-content:center;font-size:16px">?</span><span class="section-title">Domande Frequenti</span></div>';
+  faq.forEach((sec,si) => {
+    h += `<div class="faq-cat" id="faqCat${si}">
+      <button class="faq-cat-header" onclick="toggleFaqCat(${si})">
+        <div style="display:flex;align-items:center;gap:10px"><span class="faq-cat-title">${sec.cat}</span><span class="faq-cat-count" style="background:#f0f0f0;color:#888">${sec.items.length}</span></div>
+        <svg class="faq-cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+    </div>`;
+  });
+  h += '</div>';
+  // Store FAQ data globally
+  window._faqData = faq;
+  return h;
+}
+
+function toggleFaqCat(si){
+  const el = document.getElementById('faqCat'+si);
+  if(el.classList.contains('open')){
+    el.classList.remove('open');
+    const items = el.querySelector('.faq-items');
+    if(items) items.remove();
+    return;
+  }
+  document.querySelectorAll('.faq-cat.open').forEach(c => { c.classList.remove('open'); const it=c.querySelector('.faq-items'); if(it)it.remove(); });
+  el.classList.add('open');
+  const sec = window._faqData[si];
+  let h = '<div class="faq-items">';
+  sec.items.forEach((item,ii) => {
+    h += `<div class="faq-item"><button class="faq-q" id="faqQ${si}_${ii}" onclick="toggleFaqItem(${si},${ii})">
+      <svg class="faq-q-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      <span class="faq-q-text">${item.q}</span>
+    </button></div>`;
+  });
+  h += '</div>';
+  el.insertAdjacentHTML('beforeend', h);
+}
+
+function toggleFaqItem(si,ii){
+  const btn = document.getElementById('faqQ'+si+'_'+ii);
+  const parent = btn.closest('.faq-item');
+  const existing = parent.querySelector('.faq-a');
+  if(existing){ existing.remove(); btn.classList.remove('open'); return; }
+  btn.classList.add('open');
+  const item = window._faqData[si].items[ii];
+  parent.insertAdjacentHTML('beforeend', `<div class="faq-a"><p>${item.a}</p></div>`);
+}
+</script>
+</body>
+</html>
